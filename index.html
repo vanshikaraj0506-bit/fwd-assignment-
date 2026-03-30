@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Royal North Indian Thali</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<style>
+body {
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  background-color: #eaf4fb;   /* soft light blue background */
+  color: #2c3e50;              /* dark blue-grey text */
+}
+
+header {
+  background-color: #3b5998;   /* muted navy blue */
+  color: #ffffff;
+  padding: 1rem;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #d0e6f7;              /* lighter blue hover effect */
+}
+
+.intro, .featured, .recipe {
+  padding: 2rem;
+  text-align: center;
+}
+
+.grid {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #cfd8dc;   /* soft grey-blue border */
+  border-radius: 6px;
+  padding: 1rem;
+  width: 220px;
+  transition: box-shadow 0.3s;
+}
+
+.card:hover {
+  box-shadow: 0 4px 8px rgba(59, 89, 152, 0.2); /* subtle blue shadow */
+}
+
+.card img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+footer {
+  background-color: #3b5998;
+  color: #ffffff;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+  }
+  .grid {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+</style>
+<body>
+  <header>
+    <h1>Royal North Indian Thali</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="paneer.html">Paneer Butter Masala</a></li>
+        <li><a href="dal.html">Dal Tadka</a></li>
+        <li><a href="naan.html">Naan</a></li>
+        <li><a href="rice.html">Jeera Rice</a></li>
+        <li><a href="gulabjamun.html">Gulab Jamun</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="intro">
+    <h2>Welcome to the Royal Thali</h2>
+    <p>Experience the richness of North Indian cuisine with our curated recipes.</p>
+  </section>
+
+  <section class="featured">
+    <h2>Featured Recipes</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://img.freepik.com/premium-photo/delicious-paneer-butter-masala-photography_928503-851.jpg?w=2000" alt="Paneer Butter Masala">
+        <h3>Paneer Butter Masala</h3>
+      </div>
+      <div class="card">
+        <img src="https://img.freepik.com/premium-photo/buttertopped-rich-dal-tadka_762785-264078.jpg?w=996" alt="Dal Tadka">
+        <h3>Dal Tadka</h3>
+      </div>
+      <div class="card">
+        <img src="https://foodess.com/wp-content/uploads/2023/02/Butter-Naan-2.jpg" alt="Naan">
+        <h3>Naan</h3>
+      </div>
+ <div class="card">
+        <img src="https://myfoodstory.com/wp-content/uploads/2018/07/Perfect-Jeera-Rice-Indian-Cumin-Rice-4.jpg" alt="jeera rice">
+        <h3>jeera rice</h3>
+      </div>
+ <div class="card">
+        <img src="https://www.funfoodfrolic.com/wp-content/uploads/2020/07/Gulab-Jamun-Thumbnail.jpg" alt="gulab jamun">
+        <h3>gulab jamun</h3>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>Created by Vanshika | Inspired by Indian Heritage</p>
+  </footer>
+</body>
+</html>

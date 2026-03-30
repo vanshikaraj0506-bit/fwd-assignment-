@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Naan</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<style>
+/* General Page Styling */
+body {
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  background-color: #eaf4fb;   
+  color: #2c3e50;              
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background-color: #3b5998;   
+  color: #ffffff;
+  padding: 1rem;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+/* Navigation Bar */
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 0;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #d0e6f7;              
+}
+
+/* Recipe Section */
+.recipe {
+  max-width: 800px;
+  margin: 2rem auto;
+  background: #ffffff;
+  border: 1px solid #cfd8dc;   
+  border-radius: 8px;
+  padding: 2rem;
+  text-align: left;
+}
+
+.recipe img {
+  display: block;
+  margin: 0 auto 1.5rem;
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.recipe h2 {
+  color: #3b5998;              
+  margin-top: 1.5rem;
+}
+
+.recipe ul, .recipe ol {
+  margin-left: 1.5rem;
+}
+
+/* Footer */
+footer {
+  background-color: #3b5998;
+  color: #ffffff;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+  }
+  .recipe {
+    padding: 1rem;
+  }
+}
+</style>
+<body>
+  <header>
+    <h1>Naan</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="paneer.html">Paneer Butter Masala</a></li>
+        <li><a href="dal.html">Dal Tadka</a></li>
+        <li><a href="rice.html">Jeera Rice</a></li>
+        <li><a href="gulabjamun.html">Gulab Jamun</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="recipe">
+    <img src="https://foodess.com/wp-content/uploads/2023/02/Butter-Naan-2.jpg" alt="Butter naan" style="max-width:400px; border-radius:8px;">
+    
+    <h2>Ingredients</h2>
+    <ul>
+      <li>2 cups All-purpose Flour</li>
+      <li>1 tsp Yeast</li>
+      <li>1/2 cup Warm Water</li>
+      <li>2 tbsp Yogurt</li>
+      <li>1 tbsp Oil</li>
+      <li>1 tsp Salt</li>
+      <li>Butter or Ghee for brushing</li>
+    </ul>
+
+    <h2>Instructions</h2>
+    <ol>
+      <li>Mix yeast with warm water and let it activate for 5 minutes.</li>
+      <li>Combine flour, salt, yogurt, and oil in a bowl.</li>
+      <li>Add yeast mixture and knead into a soft dough.</li>
+      <li>Cover and let the dough rest for 1–2 hours until doubled.</li>
+      <li>Divide into balls, roll out flat, and cook on a hot skillet or tandoor.</li>
+      <li>Brush with butter or ghee before serving.</li>
+    </ol>
+
+    <p><strong>Preparation Time:</strong> 40 minutes</p>
+    <p><strong>Difficulty Level:</strong> Medium</p>
+  </section>
+
+  <footer>
+    <p>Created by Vanshika | Inspired by Indian Heritage</p>
+  </footer>
+</body>
+</html>
